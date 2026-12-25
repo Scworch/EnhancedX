@@ -2,7 +2,7 @@
 // @name         EnhancedX
 // @namespace    https://x.com/
 // @author       Scworch
-// @version      4.1.0
+// @version      4.1.1
 // @description  A customizable userscript that enhances X.com and Twitter
 // @match        https://x.com/*
 // @match        https://twitter.com/*
