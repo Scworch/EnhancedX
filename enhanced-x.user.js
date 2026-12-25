@@ -1,8 +1,9 @@
 // ==UserScript==
 // @name         EnhancedX
 // @namespace    https://x.com/
+// @author       Scworch
 // @version      4.1.0
-// @description  EnhancedX: download, copy, and screenshot X.com posts
+// @description  A customizable userscript that enhances X.com and Twitter
 // @match        https://x.com/*
 // @match        https://twitter.com/*
 // @require      https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js
